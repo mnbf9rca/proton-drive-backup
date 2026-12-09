@@ -4,7 +4,7 @@ FROM alpine:3.25.0 AS builder
 
 # Define versions for reproducible builds (checksums fetched dynamically)
 # Test comment to verify workflows trigger properly
-ARG RCLONE_VERSION=1.76.0
+ARG RCLONE_VERSION=1.76.1
 ARG KOPIA_VERSION=0.23.1
 
 WORKDIR /tmp
